@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dunyo Tillari va Alifbolari | Ma'lumotlar Bazasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🌍 Dunyo Tillari va Alifbolari</h1>
+        <p>Dunyodagi tillar, ularning yozuv tizimlari va alifbolari haqida to'liq ma'lumot</p>
+    </header>
+
+    <div class="stats">
+        <div class="stat-card">
+            <div class="number" id="totalCount">0</div>
+            <div class="label">Jami Tillar</div>
+        </div>
+        <div class="stat-card">
+            <div class="number" id="scriptCount">0</div>
+            <div class="label">Yozuv Tizimlari</div>
+        </div>
+        <div class="stat-card">
+            <div class="number" id="countryCount">0</div>
+            <div class="label">Davlatlar</div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="search-section">
+            <input type="text" id="searchInput" placeholder="🔍 Til, davlat yoki alifbo nomi bo'yicha qidirish...">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-script="all">Barchasi</button>
+                <button class="filter-btn" data-script="Lotin">Lotin</button>
+                <button class="filter-btn" data-script="Kirill">Kirill</button>
+                <button class="filter-btn" data-script="Arab">Arab</button>
+                <button class="filter-btn" data-script="Devanagari">Devanagari</button>
+                <button class="filter-btn" data-script="Xitoy">Xitoy yozuvi</button>
+                <button class="filter-btn" data-script="Boshqa">Boshqa</button>
+            </div>
+        </div>
+        <div id="languagesGrid" class="languages-grid"></div>
+    </div>
+
+    <footer>
+        <p>📚 Ma'lumotlar bazasida 200+ til va 100+ davlat mavjud | Yangilanishlar davom etmoqda</p>
+        <p style="margin-top: 10px; font-size: 0.8rem;">Eslatma: Dunyoda 7,000 ga yaqin til mavjud. Bu saytda eng keng tarqalgan tillar ko'rsatilgan.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
